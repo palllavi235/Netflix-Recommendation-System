@@ -1,0 +1,158 @@
+{
+  "validation_mode": "full",
+  "total_ratings": 100480507,
+  "total_users": 480189,
+  "total_movies": 17770,
+  "date_min": "1999-11-11",
+  "date_max": "2005-12-31",
+  "rating_distribution": {
+    "1": 4617990,
+    "2": 10132080,
+    "3": 28811247,
+    "4": 33750958,
+    "5": 23168232
+  },
+  "user_activity_statistics": {
+    "count": 480189,
+    "mean": 209.25199660966828,
+    "std": 302.33915548701754,
+    "min": 1,
+    "25%": 39.0,
+    "50%": 96.0,
+    "75%": 259.0,
+    "max": 17653
+  },
+  "movie_popularity_statistics": {
+    "count": 17770,
+    "mean": 5654.502363534046,
+    "std": 16909.673269195137,
+    "min": 3,
+    "25%": 192.0,
+    "50%": 561.0,
+    "75%": 2667.75,
+    "max": 232944
+  },
+  "top_movies_by_rating_count": [
+    {
+      "movie_id": 5317,
+      "rating_count": 232944,
+      "year": 2000.0,
+      "title": "Miss Congeniality"
+    },
+    {
+      "movie_id": 15124,
+      "rating_count": 216596,
+      "year": 1996.0,
+      "title": "Independence Day"
+    },
+    {
+      "movie_id": 14313,
+      "rating_count": 200832,
+      "year": 2000.0,
+      "title": "The Patriot"
+    },
+    {
+      "movie_id": 15205,
+      "rating_count": 196397,
+      "year": 2004.0,
+      "title": "The Day After Tomorrow"
+    },
+    {
+      "movie_id": 1905,
+      "rating_count": 193941,
+      "year": 2003.0,
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl"
+    },
+    {
+      "movie_id": 6287,
+      "rating_count": 193295,
+      "year": 1990.0,
+      "title": "Pretty Woman"
+    },
+    {
+      "movie_id": 11283,
+      "rating_count": 181508,
+      "year": 1994.0,
+      "title": "Forrest Gump"
+    },
+    {
+      "movie_id": 16377,
+      "rating_count": 181426,
+      "year": 1999.0,
+      "title": "The Green Mile"
+    },
+    {
+      "movie_id": 16242,
+      "rating_count": 178068,
+      "year": 1997.0,
+      "title": "Con Air"
+    },
+    {
+      "movie_id": 12470,
+      "rating_count": 177556,
+      "year": 1996.0,
+      "title": "Twister"
+    },
+    {
+      "movie_id": 15582,
+      "rating_count": 176539,
+      "year": 2002.0,
+      "title": "Sweet Home Alabama"
+    },
+    {
+      "movie_id": 9340,
+      "rating_count": 173596,
+      "year": 2001.0,
+      "title": "Pearl Harbor"
+    },
+    {
+      "movie_id": 6972,
+      "rating_count": 171991,
+      "year": 1998.0,
+      "title": "Armageddon"
+    },
+    {
+      "movie_id": 12317,
+      "rating_count": 164792,
+      "year": 1996.0,
+      "title": "The Rock"
+    },
+    {
+      "movie_id": 2152,
+      "rating_count": 162597,
+      "year": 2000.0,
+      "title": "What Women Want"
+    },
+    {
+      "movie_id": 3860,
+      "rating_count": 160454,
+      "year": 2003.0,
+      "title": "Bruce Almighty"
+    },
+    {
+      "movie_id": 15107,
+      "rating_count": 160326,
+      "year": 2001.0,
+      "title": "Ocean's Eleven"
+    },
+    {
+      "movie_id": 6037,
+      "rating_count": 158601,
+      "year": 2002.0,
+      "title": "The Bourne Identity"
+    },
+    {
+      "movie_id": 4432,
+      "rating_count": 156183,
+      "year": 2003.0,
+      "title": "The Italian Job"
+    },
+    {
+      "movie_id": 5496,
+      "rating_count": 155714,
+      "year": 2004.0,
+      "title": "I, Robot"
+    }
+  ],
+  "safety_note": "Validation streams raw files and stores aggregate counters only. No recommender model is retrained and no full user-item matrix is constructed."
+}

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Raw and large generated data
+data/raw/*
+!data/raw/.gitkeep
+*.parquet
+*.feather
+*.h5
+*.hdf5
+netflix_full.*
+
+# Local caches
+data/processed/*cache*
+dashboard/assets/cache/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+.streamlit/secrets.toml
