@@ -4,6 +4,9 @@ A competition-ready recommendation system for personalized content discovery usi
 
 The modeling pipeline is intentionally preserved as implemented: User Collaborative Filtering, Item Collaborative Filtering, SVD Matrix Factorization, and the Hybrid Recommender are not retrained on the full Netflix corpus. Experiments are performed on representative sampled artifacts, while full-dataset processing is demonstrated through a safe, chunked validation workflow.
 
+# Live Demo 
+https://netflix-recommendation-system-nu93omtbmahuwnbcx6fjje.streamlit.app/
+
 ## Problem Statement
 
 Streaming platforms need to surface relevant movies from a large catalog while balancing accuracy, personalization, explainability, and operational feasibility. This project builds and evaluates recommendation approaches that can generate Top-K movie recommendations from sparse user-rating behavior.
